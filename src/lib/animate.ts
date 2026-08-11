@@ -31,7 +31,10 @@ export async function recordLoop(base: HTMLCanvasElement, ms = 3000): Promise<Bl
   const ctx = stage.getContext("2d")!;
   const stream = stage.captureStream(30);
   const mime = pickMime();
-  const rec = new MediaRecorder(stream, mime ? { mimeType: mime, videoBitsPerSecond: 8e6 } : undefined);
+  const rec = new MediaRecorder(
+    stream,
+    mime ? { mimeType: mime, videoBitsPerSecond: 8e6 } : undefined,
+  );
   const chunks: BlobPart[] = [];
   rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
 

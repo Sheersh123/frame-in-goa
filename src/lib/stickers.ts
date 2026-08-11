@@ -232,7 +232,15 @@ export function scooter(ctx: Ctx, t: Theme, x: number, y: number, s: number) {
   ctx.restore();
 }
 
-export function surfboard(ctx: Ctx, t: Theme, x: number, y: number, s: number, rot = 0, c?: string) {
+export function surfboard(
+  ctx: Ctx,
+  t: Theme,
+  x: number,
+  y: number,
+  s: number,
+  rot = 0,
+  c?: string,
+) {
   ctx.save();
   ctx.translate(x, y);
   ctx.rotate(rot);

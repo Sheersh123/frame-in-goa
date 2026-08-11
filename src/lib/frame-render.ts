@@ -400,12 +400,7 @@ export function renderCard(
     const wy = colY + 60 + lines.length * 34 + i * 12;
     ctx.beginPath();
     for (let dx = -colW / 2 + 24; dx < colW / 2 - 24; dx += 16) {
-      ctx.quadraticCurveTo(
-        colX[2]! + colW / 2 + dx + 4,
-        wy - 5,
-        colX[2]! + colW / 2 + dx + 16,
-        wy,
-      );
+      ctx.quadraticCurveTo(colX[2]! + colW / 2 + dx + 4, wy - 5, colX[2]! + colW / 2 + dx + 16, wy);
     }
     ctx.stroke();
   }

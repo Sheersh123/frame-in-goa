@@ -97,11 +97,8 @@
     var(--coral) 74%,
     var(--sea) 100%
   );
-  --gradient-night: radial-gradient(
-      120% 90% at 50% -10%,
-      oklch(0.4 0.16 22 / 0.55) 0%,
-      transparent 60%
-    ),
+  --gradient-night:
+    radial-gradient(120% 90% at 50% -10%, oklch(0.4 0.16 22 / 0.55) 0%, transparent 60%),
     radial-gradient(90% 70% at 90% 100%, oklch(0.45 0.12 210 / 0.35) 0%, transparent 65%);
   --shadow-glow: 0 24px 70px -24px oklch(0.68 0.2 32 / 0.65);
   --font-display: "Archivo Black", system-ui, sans-serif;
@@ -120,7 +117,6 @@
   --font-body: var(--font-body);
   --font-mono: var(--font-mono);
 }
-
 
 .dark {
   --background: oklch(0.129 0.042 264.695);
@@ -191,4 +187,3 @@
   border-radius: var(--radius-2xl);
   backdrop-filter: blur(12px);
 }
-

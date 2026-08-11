@@ -249,8 +249,8 @@ function Index() {
           <span className="text-gradient-sunset">FRAME IN GOA</span>
         </h1>
         <p className="mx-auto mt-4 max-w-lg text-sm text-muted-foreground sm:text-base">
-          Drop a photo, get an illustrated Goa builder pass, PFP frame or X banner. Four themes,
-          a generated builder class, an animated share card. No login, no waiting.
+          Drop a photo, get an illustrated Goa builder pass, PFP frame or X banner. Four themes, a
+          generated builder class, an animated share card. No login, no waiting.
         </p>
       </header>
 
