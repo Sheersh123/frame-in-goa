@@ -72,7 +72,6 @@ blank/default thumbnail.
 
 • Mobile-friendly: Most people will use this from their phone.
 
-
 PS - Build like no one has build it because this is an hackathon task and millions of people will be doing it make sure it should be unique among millions of people
 
 This project was built with [Lovable](https://lovable.dev).
